@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Control de Calificaciones</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <h1>Sistema de Control de Calificaciones</h1>
+
+  <form id="formEstudiante">
+    <input type="text" id="cuenta" placeholder="Número de cuenta" required>
+    <input type="text" id="nombre" placeholder="Nombre del estudiante" required>
+    <input type="text" id="asignatura" placeholder="Asignatura" required>
+    <input type="number" id="parcial1" placeholder="Nota I Parcial" min="0" max="100" required>
+    <input type="number" id="parcial2" placeholder="Nota II Parcial" min="0" max="100" required>
+    <input type="number" id="parcial3" placeholder="Nota III Parcial" min="0" max="100" required>
+    <button type="submit">Agregar</button>
+  </form>
+
+  <input type="text" id="buscar" placeholder="Buscar por nombre...">
+
+  <p>Total estudiantes: <span id="contador">0</span></p>
+  <p>Aprobados: <span id="aprobados">0</span> | Reprobados: <span id="reprobados">0</span> | Promedio general: <span id="promGeneral">0</span></p>
+
+  <table id="tablaEstudiantes">
+    <thead>
+      <tr>
+        <th>Cuenta</th>
+        <th>Nombre</th>
+        <th>Asignatura</th>
+        <th>Parcial I</th>
+        <th>Parcial II</th>
+        <th>Parcial III</th>
+        <th>Promedio</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
